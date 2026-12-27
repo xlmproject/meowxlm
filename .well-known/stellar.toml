@@ -1,0 +1,17 @@
+# MEOW TOKEN — Stellar Mainnet
+
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+
+[DOCUMENTATION]
+ORG_NAME="MEOW TOKEN"
+ORG_URL="https://meowxlm.pages.dev"
+ORG_DESCRIPTION="MEOW is a community-driven digital asset built on the Stellar blockchain, designed for fast, low-cost transactions. Stated total supply: 600 billion MEOW."
+ORG_LOGO="https://meowxlm.pages.dev/cat.png"
+
+[[CURRENCIES]]
+code="MEOW"
+issuer="GDHIR5OHKSZCHZU45GTDNWRZ7XUYZCPSUGXVWNZUEAJWRWRQ3BCNDXLM"
+display_decimals=7
+name="MEOW TOKEN"
+desc="MEOW is a community-driven digital asset on the Stellar blockchain, focused on fast, low-cost transactions and community participation. Stated total supply: 600,000,000,000 MEOW."
+image="https://meowxlm.pages.dev/cat.png"
